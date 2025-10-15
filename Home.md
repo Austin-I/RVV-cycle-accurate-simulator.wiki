@@ -10,7 +10,7 @@ There are 32 vector registers (from _v0_ to _v31_), each of length **VLEN** [bit
 There are also seven CSRs (Control-Status Registers):
 | No. | CSR | Description |
 | --- | --- | --- |
-|1 | vstart | Vector start element index.                        |
+|1 | [vstart](vstart) | Vector start element index.              |
 |2 | vxsat  | Fixed-point saturate flag.                         |
 |3 | vxrm   | Fixed-point rounding mode.                         |
 |4 | vcsr   | Vector control and status registers. (extra ones?) |
