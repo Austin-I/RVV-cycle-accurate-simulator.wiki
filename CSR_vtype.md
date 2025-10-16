@@ -56,7 +56,7 @@ The LMUL value is given by $LMUL = 2^k$, where $k = vlmul[2:0] \in \{-3, -2, -1,
 | 0b010 | 4 | 8 | 4*VLEN/SEW | v n, ..., v n+3 |
 | 0b011 | 8 | 4 | 8*VLEN/SEW | v n, ..., v n+7 |
 
-The grouped VLMAX is calculated with `VLMAX = LMUL * (ELEN / SEW)`.
+The grouped VLMAX is calculated with `VLMAX = LMUL * (VLEN / SEW)`.
 
 ## vma and vta
 
