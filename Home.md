@@ -7,7 +7,7 @@ Here are some notes from building this program and going through the RISC-V ISA 
 
 There are 32 vector registers (from _v0_ to _v31_), each of length **VLEN** [bits].
 
-There are also seven CSRs (Control-Status Registers):
+There are also seven CSRs (Control-Status Registers) of width **XLEN** [bits] (32 bits for RV32 and 64 bits for RV64):
 | No. | CSR | Description |
 | --- | --- | --- |
 |1 | [vstart](vstart) | Vector start element index.                      |
