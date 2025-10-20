@@ -6,7 +6,7 @@ The vector length (vl) CSR is an unsigned integer that sets the number of elemen
 
 | Bits | Name | Description |
 | --- | --- | --- |
-| XLEN-1 : 0 | vl | Vector length |
+| XLEN-1:0 | vl | Vector length |
 
 ## vl
 
