@@ -6,7 +6,7 @@ The vstart CSR contains the index for the starting element of vector execution, 
 
 | Bits | Name | Description |
 | --- | --- | --- |
-| XLEN-1 : 0 | vstart | Start element of vector instruction execution |
+| XLEN-1:0 | vstart | Start element of vector instruction execution |
 
 
 
