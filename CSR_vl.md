@@ -2,7 +2,7 @@ This is the page for the vl CSR.
 
 # Organisation
 
-The vector length (_vl_) CSR is an unsigned integer that sets the number of elements that will be computed. If _vl_ is set to N, then the following vector instructions calculates the results for the first N elements in the vector, the remaining elements are known as the tail. The tail elements are handled according to the vta value in the [vtype CSR](CSR_vtype).
+The vector length (vl) CSR is an unsigned integer that sets the number of elements that will be computed. If vl is set to _N_, then the following vector instructions calculates the results for the first _N_ elements in the vector, the remaining elements are known as the tail. The tail elements are handled according to the vta value in the [vtype CSR](CSR_vtype).
 
 | Bits | Name | Description |
 | --- | --- | --- |
