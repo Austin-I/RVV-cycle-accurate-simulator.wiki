@@ -6,4 +6,4 @@ This CSR defines the vector register witdth VLEN in bytes (`vlenb = VLEN / 8`). 
 
 | Bits | Name | Description |
 | --- | --- | --- |
-| XLEN-1 : 0 | vlenb | Width of a vector register [bytes] |
+| XLEN-1:0 | vlenb | Width of a vector register [bytes] |
